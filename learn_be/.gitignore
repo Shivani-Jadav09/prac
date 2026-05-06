@@ -1,0 +1,64 @@
+# ========================
+# Build outputs
+# ========================
+bin/
+obj/
+out/
+publish/
+
+# ========================
+# User secrets / configs (IMPORTANT)
+# ========================
+appsettings.Development.json
+appsettings.Production.json
+appsettings.*.json
+secrets.json
+*.pfx
+*.p12
+
+# ========================
+# Environment files
+# ========================
+.env
+
+# ========================
+# Visual Studio / Rider
+# ========================
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+
+# ========================
+# EF Core
+# ========================
+Migrations/*Designer.cs
+Migrations/*.Snapshot.cs
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Publish artifacts
+# ========================
+wwwroot/uploads/
+publish/
+
+# ========================
+# Secrets safety (VERY IMPORTANT)
+# ========================
+*.key
+*.pem
+*.secret
